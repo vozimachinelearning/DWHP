@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeerWebSite - Decentralized Report Manager</title>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" type="text/css" href="css/mui.css">
+    <link rel="stylesheet" type="text/css" href="css/report_app.css">
+    
+    <!-- Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/webtorrent@latest/webtorrent.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ipfs@*/dist/index.min.js"></script>
+    
+    <!-- SystemJS -->
+    <script type="text/javascript" src="./jspm_packages/system.js"></script>
+    <script type="text/javascript" src="./config.js"></script>
+</head>
+<body id='body'>
+    <script>
+        System.import('./JavaScript/js/SampleApp/init_report.js');
+    </script>
+</body>
+</html>
